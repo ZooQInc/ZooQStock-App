@@ -1,0 +1,1 @@
+# ZooQStock-App
